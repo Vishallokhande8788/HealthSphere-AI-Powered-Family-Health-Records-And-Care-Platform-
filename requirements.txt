@@ -1,2 +1,8 @@
-google-genai
+
+Django
+djangorestframework
+django-cors-headers
+djangorestframework-simplejwt
 python-dotenv
+google-genai
+gunicorn
