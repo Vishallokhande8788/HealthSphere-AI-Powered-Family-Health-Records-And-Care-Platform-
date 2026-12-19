@@ -3,9 +3,8 @@ import axios from "axios";
 // ==================================================
 // DJANGO BACKEND URL
 // ==================================================
-
 const API_BASE_URL =
-  "https://redesigned-guacamole-69rpqqqjwpvjf4rqg-8000.app.github.dev/api/";
+  "https://symmetrical-broccoli-q79xjjjw6jgj24q45-8000.app.github.dev/api/";
 
 // ==================================================
 // MAIN API CLIENT

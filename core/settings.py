@@ -38,6 +38,7 @@ ALLOWED_HOSTS = [
     "127.0.0.1",
     "testserver",
     "redesigned-guacamole-69rpqqqjwpvjf4rqg-8000.app.github.dev",
+    "https://symmetrical-broccoli-q79xjjjw6jgj24q45-8000.app.github.dev/",
 ]
 
 
@@ -48,7 +49,7 @@ ALLOWED_HOSTS = [
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
-    "https://redesigned-guacamole-69rpqqqjwpvjf4rqg-5173.app.github.dev",
+    "https://symmetrical-broccoli-q79xjjjw6jgj24q45-5173.app.github.dev",
 ]
 
 
